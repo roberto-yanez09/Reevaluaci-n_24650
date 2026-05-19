@@ -1,0 +1,12 @@
+C:\Users\win409\source\repos\Reevaluacion_246504B\Reevaluacion_246504B\obj\Debug\Reevaluacion_246504B.vbprojAssemblyReference.cache
+C:\Users\win409\source\repos\Reevaluacion_246504B\Reevaluacion_246504B\obj\Debug\Reevaluacion_246504B.Form1.resources
+C:\Users\win409\source\repos\Reevaluacion_246504B\Reevaluacion_246504B\obj\Debug\Reevaluacion_246504B.Resources.resources
+C:\Users\win409\source\repos\Reevaluacion_246504B\Reevaluacion_246504B\obj\Debug\Reevaluacion_246504B.vbproj.GenerateResource.cache
+C:\Users\win409\source\repos\Reevaluacion_246504B\Reevaluacion_246504B\obj\Debug\Reevaluacion_246504B.vbproj.CoreCompileInputs.cache
+C:\Users\win409\source\repos\Reevaluacion_246504B\Reevaluacion_246504B\bin\Debug\Reevaluacion_246504B.exe.config
+C:\Users\win409\source\repos\Reevaluacion_246504B\Reevaluacion_246504B\bin\Debug\Reevaluacion_246504B.exe
+C:\Users\win409\source\repos\Reevaluacion_246504B\Reevaluacion_246504B\bin\Debug\Reevaluacion_246504B.pdb
+C:\Users\win409\source\repos\Reevaluacion_246504B\Reevaluacion_246504B\bin\Debug\Reevaluacion_246504B.xml
+C:\Users\win409\source\repos\Reevaluacion_246504B\Reevaluacion_246504B\obj\Debug\Reevaluacion_246504B.exe
+C:\Users\win409\source\repos\Reevaluacion_246504B\Reevaluacion_246504B\obj\Debug\Reevaluacion_246504B.xml
+C:\Users\win409\source\repos\Reevaluacion_246504B\Reevaluacion_246504B\obj\Debug\Reevaluacion_246504B.pdb
